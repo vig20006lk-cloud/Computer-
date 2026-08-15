@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #F8F8F8;
+    color: #1F2937;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  }
+}
+
+/* Custom theme color utility helpers if needed */
+.bg-primary {
+  background-color: #FF5722;
+}
+.bg-primary-hover:hover {
+  background-color: #E64A19;
+}
+.text-primary {
+  color: #FF5722;
+}
+.border-primary {
+  border-color: #FF5722;
+}
+.bg-secondary {
+  background-color: #FF9800;
+}
+.text-secondary {
+  color: #FF9800;
+}

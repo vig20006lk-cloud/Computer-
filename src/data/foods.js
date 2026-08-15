@@ -1,0 +1,237 @@
+export const foods = [
+  // Royal Biryani (rest_1)
+  {
+    id: 'food_101',
+    restaurantId: 'rest_1',
+    restaurantName: 'Royal Biryani',
+    name: 'Hyderabadi Chicken Dum Biryani',
+    description: 'Long grain basmati rice cooked with succulent chicken pieces infused with rich aromatic spices and saffron.',
+    price: 280,
+    rating: 4.9,
+    reviewsCount: 450,
+    isVeg: false,
+    category: 'Biryani',
+    image: 'https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=500',
+    popular: true
+  },
+  {
+    id: 'food_102',
+    restaurantId: 'rest_1',
+    restaurantName: 'Royal Biryani',
+    name: 'Special Mutton Dum Biryani',
+    description: 'Tender mutton pieces layered with fragrant basmati rice, caramelized onions, and secret Royal spices.',
+    price: 360,
+    rating: 4.8,
+    reviewsCount: 310,
+    isVeg: false,
+    category: 'Biryani',
+    image: 'https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=500',
+    popular: true
+  },
+  {
+    id: 'food_103',
+    restaurantId: 'rest_1',
+    restaurantName: 'Royal Biryani',
+    name: 'Chicken 65 Starter',
+    description: 'Crispy, deep-fried spicy chicken morsels marinated in curry leaves, yogurt, and red chilies.',
+    price: 220,
+    rating: 4.7,
+    reviewsCount: 220,
+    isVeg: false,
+    category: 'Chicken',
+    image: 'https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500',
+    popular: true
+  },
+  {
+    id: 'food_104',
+    restaurantId: 'rest_1',
+    restaurantName: 'Royal Biryani',
+    name: 'Paneer Butter Masala Biryani',
+    description: 'Fragrant basmati rice layered with juicy cottage cheese cubes cooked in rich tomato gravy.',
+    price: 240,
+    rating: 4.5,
+    reviewsCount: 140,
+    isVeg: true,
+    category: 'Biryani',
+    image: 'https://images.unsplash.com/photo-1645177628172-a94c1f96e6db?w=500',
+    popular: false
+  },
+
+  // Spice Hub (rest_2)
+  {
+    id: 'food_201',
+    restaurantId: 'rest_2',
+    restaurantName: 'Spice Hub',
+    name: 'Butter Chicken Gravy',
+    description: 'Classic Delhi-style tender chicken in a velvety, buttery tomato cashew gravy.',
+    price: 320,
+    rating: 4.8,
+    reviewsCount: 520,
+    isVeg: false,
+    category: 'Chicken',
+    image: 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500',
+    popular: true
+  },
+  {
+    id: 'food_202',
+    restaurantId: 'rest_2',
+    restaurantName: 'Spice Hub',
+    name: 'Garlic Butter Naan (2 Pcs)',
+    description: 'Leavened flatbread freshly baked in tandoor oven, brushed with garlic and clarified butter.',
+    price: 80,
+    rating: 4.6,
+    reviewsCount: 400,
+    isVeg: true,
+    category: 'North Indian',
+    image: 'https://images.unsplash.com/photo-1626074353765-517a681e40be?w=500',
+    popular: false
+  },
+  {
+    id: 'food_203',
+    restaurantId: 'rest_2',
+    restaurantName: 'Spice Hub',
+    name: 'Hakka Fried Noodles',
+    description: 'Wok-tossed noodles with fresh crunchy vegetables, soy sauce, and aromatic spring onions.',
+    price: 190,
+    rating: 4.4,
+    reviewsCount: 290,
+    isVeg: true,
+    category: 'Chinese',
+    image: 'https://images.unsplash.com/photo-1585032226651-759b368d7246?w=500',
+    popular: false
+  },
+
+  // Pizza Corner (rest_3)
+  {
+    id: 'food_301',
+    restaurantId: 'rest_3',
+    restaurantName: 'Pizza Corner',
+    name: 'Pepperoni Overload Pizza',
+    description: 'Hand-tossed crust topped with rich tomato sauce, mozzarella cheese, and generous pepperoni slices.',
+    price: 450,
+    rating: 4.9,
+    reviewsCount: 610,
+    isVeg: false,
+    category: 'Pizza',
+    image: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500',
+    popular: true
+  },
+  {
+    id: 'food_302',
+    restaurantId: 'rest_3',
+    restaurantName: 'Pizza Corner',
+    name: 'Farmhouse Veg Delight Pizza',
+    description: 'Loaded with capsicum, sweet corn, sliced mushrooms, paneer, and extra mozzarella cheese.',
+    price: 380,
+    rating: 4.7,
+    reviewsCount: 430,
+    isVeg: true,
+    category: 'Pizza',
+    image: 'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=500',
+    popular: true
+  },
+  {
+    id: 'food_303',
+    restaurantId: 'rest_3',
+    restaurantName: 'Pizza Corner',
+    name: 'Cheesy Garlic Breadsticks',
+    description: 'Freshly baked bread filled with garlic butter, mozzarella cheese, and Italian oregano.',
+    price: 160,
+    rating: 4.6,
+    reviewsCount: 380,
+    isVeg: true,
+    category: 'Pizza',
+    image: 'https://images.unsplash.com/photo-1541745537411-b8046dc6d66c?w=500',
+    popular: false
+  },
+
+  // Burger House (rest_4)
+  {
+    id: 'food_401',
+    restaurantId: 'rest_4',
+    restaurantName: 'Burger House',
+    name: 'Double Cheese Crunch Burger',
+    description: 'Juicy grilled chicken patty with double cheddar cheese, lettuce, pickles, and house sauce.',
+    price: 240,
+    rating: 4.7,
+    reviewsCount: 340,
+    isVeg: false,
+    category: 'Burger',
+    image: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500',
+    popular: true
+  },
+  {
+    id: 'food_402',
+    restaurantId: 'rest_4',
+    restaurantName: 'Burger House',
+    name: 'Crispy Veg Spicy Burger',
+    description: 'Crispy potato patty infused with spicy jalapeños, fresh lettuce, and chipotle mayo.',
+    price: 160,
+    rating: 4.5,
+    reviewsCount: 210,
+    isVeg: true,
+    category: 'Burger',
+    image: 'https://images.unsplash.com/photo-1550547660-d9450f859349?w=500',
+    popular: false
+  },
+  {
+    id: 'food_403',
+    restaurantId: 'rest_4',
+    restaurantName: 'Burger House',
+    name: 'Chocolate Lava Cake',
+    description: 'Warm chocolate cake with a molten chocolate center served with vanilla drizzle.',
+    price: 120,
+    rating: 4.8,
+    reviewsCount: 500,
+    isVeg: true,
+    category: 'Desserts',
+    image: 'https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=500',
+    popular: true
+  },
+
+  // Chennai Foodies (rest_5)
+  {
+    id: 'food_501',
+    restaurantId: 'rest_5',
+    restaurantName: 'Chennai Foodies',
+    name: 'Chettinad Pepper Chicken',
+    description: 'Authentic fiery Chettinad style chicken stir-fry with crushed black pepper and curry leaves.',
+    price: 260,
+    rating: 4.8,
+    reviewsCount: 290,
+    isVeg: false,
+    category: 'Chicken',
+    image: 'https://images.unsplash.com/photo-1610192244261-3f33de3f55e4?w=500',
+    popular: true
+  },
+
+  // South Indian Kitchen (rest_6)
+  {
+    id: 'food_601',
+    restaurantId: 'rest_6',
+    restaurantName: 'South Indian Kitchen',
+    name: 'Ghee Roast Masala Dosa',
+    description: 'Crispy golden crepe roasted in pure cow ghee, stuffed with seasoned potato masala, served with coconut chutney.',
+    price: 130,
+    rating: 4.9,
+    reviewsCount: 880,
+    isVeg: true,
+    category: 'South Indian',
+    image: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500',
+    popular: true
+  },
+  {
+    id: 'food_602',
+    restaurantId: 'rest_6',
+    restaurantName: 'South Indian Kitchen',
+    name: 'Filter Coffee (Hot)',
+    description: 'Traditional South Indian chicory-infused strong filter coffee brewed in brass filter.',
+    price: 50,
+    rating: 4.9,
+    reviewsCount: 950,
+    isVeg: true,
+    category: 'Beverages',
+    image: 'https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500',
+    popular: true
+  }
+];
